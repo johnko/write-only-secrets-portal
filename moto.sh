@@ -7,7 +7,7 @@ set -exuo pipefail
 PYTHON_VERSION=3.15.2
 
 # renovate: datasource=pypi depName=pipx packageName=pipx
-PIPX_VERSION=1.19.1
+PIPX_VERSION=1.19.2
 
 # renovate: datasource=pypi depName=poetry packageName=poetry
 POETRY_VERSION=2.5.2
